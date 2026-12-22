@@ -23,12 +23,12 @@ The results are printed on one line with no separators. For 1 to 15:
 
 ## Getting started
 
-You need **JDK 25**, with `JAVA_HOME` pointing to it. The included wrapper downloads Maven on first use.
+You need **JDK 25**, with `JAVA_HOME` pointing to it, and **Maven**.
 
 ```shell
-./mvnw compile                                                  # build
+mvn compile                                                     # build
 java -cp target/classes com.company.FizzBuzzNumbersApplication  # run
-./mvnw test                                                     # test
+mvn test                                                        # test
 ```
 
 ## Structure
